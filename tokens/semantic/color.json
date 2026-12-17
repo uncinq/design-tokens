@@ -16,6 +16,16 @@
       "strong": {
         "$value": "{color.brand.strong}",
         "$type": "color"
+      },
+      "onDark": {
+        "$value": "{color.accent.muted}",
+        "$type": "color",
+        "$description": "The accent on a dark surface (dark blocks and heroes, footers): the default accent is too dark there."
+      },
+      "onLight": {
+        "$value": "{color.accent.hover}",
+        "$type": "color",
+        "$description": "The accent on light and highlight surfaces, where the default accent can fall under 4.5:1."
       }
     },
     "active": {
@@ -76,6 +86,11 @@
           "$value": "{color.gray.600}",
           "$type": "color"
         }
+      },
+      "control": {
+        "$value": "{color.gray.500}",
+        "$type": "color",
+        "$description": "Form fields and other controls: 3:1 at least against the page (WCAG 1.4.11), where --color-border is a hairline."
       }
     },
     "brand": {
@@ -194,7 +209,7 @@
         "$type": "color"
       },
       "strong": {
-        "$value": "{color.gray.500}",
+        "$value": "{color.gray.600}",
         "$type": "color"
       }
     },
@@ -286,6 +301,16 @@
       "white": {
         "$value": "{color.black}",
         "$type": "color"
+      },
+      "darkSoft": {
+        "$value": "{color.gray.200}",
+        "$type": "color",
+        "$description": "Body text on a dark surface that should not be full white (footers)."
+      },
+      "darkMuted": {
+        "$value": "{color.gray.300}",
+        "$type": "color",
+        "$description": "Secondary text on a dark surface (footer titles, bottom line)."
       }
     },
     "shadow": {

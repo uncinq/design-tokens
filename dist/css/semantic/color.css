@@ -9,6 +9,8 @@
     --color-accent-hover: var(--color-brand-hover);
     --color-accent-muted: var(--color-brand-muted);
     --color-accent-strong: var(--color-brand-strong);
+    --color-accent-on-dark: var(--color-accent-muted);
+    --color-accent-on-light: var(--color-accent-hover);
     --color-active: var(--color-accent);
     --color-backdrop: oklch(from var(--color-black) l c h / var(--opacity-backdrop));
     --color-background: var(--color-white);
@@ -22,6 +24,7 @@
     --color-border-on-muted: var(--color-gray-300);
     --color-border-hover: var(--color-gray-500);
     --color-border-hover-on-muted: var(--color-gray-600);
+    --color-border-control: var(--color-gray-500);
     --color-brand: var(--color-sienna-600);
     --color-brand-hover: var(--color-sienna-700);
     --color-brand-muted: var(--color-sienna-100);
@@ -48,7 +51,7 @@
     --color-light: var(--color-gray-200);
     --color-light-hover: var(--color-gray-300);
     --color-light-muted: var(--color-gray-100);
-    --color-light-strong: var(--color-gray-500);
+    --color-light-strong: var(--color-gray-600);
     --color-link: var(--color-text);
     --color-link-active: var(--color-active);
     --color-link-hover: var(--color-accent);
@@ -70,6 +73,8 @@
     --color-on-surface: var(--color-text);
     --color-on-warning: var(--color-gray-900);
     --color-on-white: var(--color-black);
+    --color-on-dark-soft: var(--color-gray-200);
+    --color-on-dark-muted: var(--color-gray-300);
     --color-shadow: var(--color-black);
     --color-shadow-light: oklch(from var(--color-shadow) l c h / var(--opacity-shadow));
     --color-shadow-medium: oklch(from var(--color-shadow) l c h / var(--opacity-backdrop));

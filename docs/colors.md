@@ -84,6 +84,8 @@ Semantic tokens are named by purpose and reference primitives through `var()`.
 --color-brand-strong  /* darkest brand shade */
 
 --color-accent        /* equals brand by default, override independently if needed */
+--color-accent-on-dark   /* the accent on a dark surface: accent-muted */
+--color-accent-on-light  /* the accent on light and highlight surfaces: accent-hover */
 ```
 
 The default brand is **sienna**, a warm brick-red. `--color-accent` and its variants alias brand, so overriding brand alone moves both.
@@ -135,6 +137,8 @@ These exist so that contrast holds when a color becomes the background. `--color
 --color-on-brand      /* white */
 --color-on-accent     /* white */
 --color-on-dark       /* white */
+--color-on-dark-soft  /* gray-200, body text on dark that is not full white */
+--color-on-dark-muted /* gray-300, secondary text on dark */
 --color-on-black      /* white */
 --color-on-light      /* gray-900 */
 --color-on-white      /* black */
@@ -149,6 +153,16 @@ These exist so that contrast holds when a color becomes the background. `--color
 ```
 
 The name carries no role on purpose. A role-specific variant keeps the role and moves `on` to the end: `--color-border-on-muted` is the border tuned for a muted surface, next to `--color-on-muted` for the content.
+
+### Borders
+
+| Token | Default | Usage |
+| --- | --- | --- |
+| `--color-border` | gray-200 | Hairlines: cards, rules, tables |
+| `--color-border-on-muted` | gray-300 | Hairlines on a muted surface |
+| `--color-border-hover` | gray-500 | Hover |
+| `--color-border-hover-on-muted` | gray-600 | Hover on a muted surface |
+| `--color-border-control` | gray-500 | Form fields and controls, 3:1 against the page (WCAG 1.4.11) |
 
 ### Status and surface variants
 
