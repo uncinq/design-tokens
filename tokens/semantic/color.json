@@ -197,11 +197,11 @@
     },
     "light": {
       "default": {
-        "$value": "{color.gray.200}",
+        "$value": "{color.gray.100}",
         "$type": "color"
       },
       "hover": {
-        "$value": "{color.gray.300}",
+        "$value": "{color.gray.200}",
         "$type": "color"
       },
       "muted": {
@@ -333,11 +333,11 @@
     },
     "success": {
       "default": {
-        "$value": "{color.green.600}",
+        "$value": "{color.green.700}",
         "$type": "color"
       },
       "hover": {
-        "$value": "{color.green.700}",
+        "$value": "{color.green.800}",
         "$type": "color"
       },
       "muted": {
@@ -345,7 +345,7 @@
         "$type": "color"
       },
       "strong": {
-        "$value": "{color.green.800}",
+        "$value": "{color.green.900}",
         "$type": "color"
       }
     },

@@ -1,12 +1,12 @@
 ---
 isIndex: false
 title: Dark mode
-description: How the dark theme overlays 13 semantic tokens, how a page opts out, and why there is no forced-dark selector.
+description: How the dark theme overlays 28 semantic tokens, how a page opts out, and why there is no forced-dark selector.
 weight: 4
 icon: moon-star
 ---
 
-The dark theme is an **overlay**, not a second palette. `tokens/themes/dark.json` re-declares 13 semantic tokens and nothing else. Every other token, including the whole primitive palette, is shared.
+The dark theme is an **overlay**, not a second palette. `tokens/themes/dark.json` re-declares 28 semantic tokens and nothing else. Every other token, including the whole primitive palette, is shared.
 
 That is the point of the semantic layer: if a component reads `--color-background` rather than `--color-white`, it needs no dark-mode branch of its own.
 
@@ -14,13 +14,28 @@ That is the point of the semantic layer: if a component reads `--color-backgroun
 
 | Token | Light | Dark |
 | --- | --- | --- |
+| `--color-accent-on-light` | accent-hover | accent-on-dark |
+| `--color-active` | accent | accent-on-dark |
 | `--color-background` | white | gray-950 |
 | `--color-background-disabled` | gray-100 | gray-900 |
 | `--color-background-media` | gray-200 | gray-800 |
 | `--color-background-muted` | gray-100 | gray-900 |
 | `--color-background-muted-hover` | gray-200 | gray-800 |
 | `--color-border` | gray-200 | gray-800 |
+| `--color-border-hover-on-muted` | gray-600 | gray-400 |
+| `--color-border-on-muted` | gray-300 | gray-700 |
 | `--color-heading` | black | white |
+| `--color-highlight` | yellow-100 | yellow-900 |
+| `--color-highlight-hover` | yellow-200 | yellow-800 |
+| `--color-highlight-muted` | yellow-100 | yellow-900 |
+| `--color-highlight-strong` | yellow-900 | yellow-100 |
+| `--color-light` | gray-100 | gray-900 |
+| `--color-light-hover` | gray-200 | gray-800 |
+| `--color-light-muted` | gray-100 | gray-900 |
+| `--color-light-strong` | gray-600 | gray-400 |
+| `--color-link-hover` | accent | accent-on-dark |
+| `--color-on-highlight` | gray-900 | gray-200 |
+| `--color-on-light` | gray-900 | gray-200 |
 | `--color-on-muted` | gray-900 | gray-200 |
 | `--color-shadow` | black | white |
 | `--color-text` | gray-900 | gray-200 |
@@ -30,6 +45,8 @@ That is the point of the semantic layer: if a component reads `--color-backgroun
 | `--form-color-background` | white | gray-900 |
 
 Two of these do more work than they look. `--color-shadow` flipping to white inverts the entire shadow system in one line, because `--color-shadow-light`, `-medium` and `-strong` all derive from it with relative color syntax. And `--color-background-surface` is not in the list at all, because it aliases `--color-background` and follows for free.
+
+`--color-light` and `--color-highlight` are surfaces, not light colors: a light or highlight block stays a step off the page in both schemes, so in dark mode they turn into dark surfaces (the muted gray, a deep yellow) and the text on them, `--color-on-light` and `--color-on-highlight`, turns light. `--color-accent-on-light` serves both surfaces, so it takes the accent meant for dark ones. So do `--color-link-hover` and `--color-active`, the accent as text on the page, where the default accent falls under 4.5:1 on gray-950.
 
 ## The generated selector
 

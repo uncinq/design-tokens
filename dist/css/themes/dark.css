@@ -6,13 +6,28 @@
 @layer tokens {
   @media (prefers-color-scheme: dark) {
     :root:not([data-color-scheme="light"]) {
+      --color-accent-on-light: var(--color-accent-on-dark);
+      --color-active: var(--color-accent-on-dark);
       --color-background: var(--color-gray-950);
       --color-background-disabled: var(--color-gray-900);
       --color-background-media: var(--color-gray-800);
       --color-background-muted: var(--color-gray-900);
       --color-background-muted-hover: var(--color-gray-800);
       --color-border: var(--color-gray-800);
+      --color-border-on-muted: var(--color-gray-700);
+      --color-border-hover-on-muted: var(--color-gray-400);
       --color-heading: var(--color-white);
+      --color-highlight: var(--color-yellow-900);
+      --color-highlight-hover: var(--color-yellow-800);
+      --color-highlight-muted: var(--color-yellow-900);
+      --color-highlight-strong: var(--color-yellow-100);
+      --color-light: var(--color-gray-900);
+      --color-light-hover: var(--color-gray-800);
+      --color-light-muted: var(--color-gray-900);
+      --color-light-strong: var(--color-gray-400);
+      --color-link-hover: var(--color-accent-on-dark);
+      --color-on-highlight: var(--color-gray-200);
+      --color-on-light: var(--color-gray-200);
       --color-on-muted: var(--color-gray-200);
       --color-shadow: var(--color-white);
       --color-text: var(--color-gray-200);

@@ -169,13 +169,13 @@ The name carries no role on purpose. A role-specific variant keeps the role and 
 | Token | Primitive | Notes |
 | --- | --- | --- |
 | `--color-danger` | red-600 | Errors, destructive actions |
-| `--color-success` | green-600 | Confirmations |
+| `--color-success` | green-700 | Confirmations, white text at 4.5:1 |
 | `--color-warning` | amber-500 | Warnings, pair with `--color-on-warning` |
 | `--color-info` | blue-600 | Informational |
 | `--color-highlight` | yellow-100 | Marked or highlighted text |
 | `--color-neutral` | gray-500 | Neutral emphasis |
 | `--color-dark` | gray-900 | Dark surfaces |
-| `--color-light` | gray-200 | Light surfaces |
+| `--color-light` | gray-100 | Light surfaces, the same grey as `--color-background-muted` |
 
 Each of these carries a `-hover`, `-muted` and `-strong` companion:
 

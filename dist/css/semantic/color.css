@@ -48,8 +48,8 @@
     --color-info-hover: var(--color-blue-700);
     --color-info-muted: var(--color-blue-100);
     --color-info-strong: var(--color-blue-800);
-    --color-light: var(--color-gray-200);
-    --color-light-hover: var(--color-gray-300);
+    --color-light: var(--color-gray-100);
+    --color-light-hover: var(--color-gray-200);
     --color-light-muted: var(--color-gray-100);
     --color-light-strong: var(--color-gray-600);
     --color-link: var(--color-text);
@@ -79,10 +79,10 @@
     --color-shadow-light: oklch(from var(--color-shadow) l c h / var(--opacity-shadow));
     --color-shadow-medium: oklch(from var(--color-shadow) l c h / var(--opacity-backdrop));
     --color-shadow-strong: oklch(from var(--color-shadow) l c h / var(--opacity-overlay));
-    --color-success: var(--color-green-600);
-    --color-success-hover: var(--color-green-700);
+    --color-success: var(--color-green-700);
+    --color-success-hover: var(--color-green-800);
     --color-success-muted: var(--color-green-100);
-    --color-success-strong: var(--color-green-800);
+    --color-success-strong: var(--color-green-900);
     --color-text: var(--color-gray-900);
     --color-text-disabled: var(--color-gray-300);
     --color-text-hover: var(--color-gray-700);
